@@ -16,7 +16,7 @@ El contexto especifico del proyecto se complementa desde Supabase (cerebro_conte
 ## URLs raw para los prompts de agentes
 
 ```
-https://raw.githubusercontent.com/[TU_USUARIO]/propositis-brain-context/main/CONTEXTO.md
-https://raw.githubusercontent.com/[TU_USUARIO]/propositis-brain-context/main/MAYA.md
-https://raw.githubusercontent.com/[TU_USUARIO]/propositis-brain-context/main/DEV.md
+https://raw.githubusercontent.com/Elon1995/propositis-brain-context/master/CONTEXTO.md
+https://raw.githubusercontent.com/Elon1995/propositis-brain-context/master/MAYA.md
+https://raw.githubusercontent.com/Elon1995/propositis-brain-context/master/DEV.md
 ```
